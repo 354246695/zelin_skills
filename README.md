@@ -10,6 +10,10 @@
 | [archify](./archify/SKILL.md) | 画架构、工作流、时序、数据流、生命周期、ERD、类图、树、时间线、瀑布图等原生图表并输出可交互单文件 HTML；把答案做成单页 explainer 页面（内置悬浮目录，可拖动、记忆位置）；支持仓库架构健康检查与 Story 视频。基于官方 3.3.0（Apache-2.0），目录为本地增强 |
 | [i-have-adhd](./i-have-adhd/SKILL.md) | 按 ADHD 读者习惯塑形输出：先给下一步动作、多步任务编号、跨轮次重述进度、不岔开话题、给具体时间估计、让完成的工作可见。基于 upstream i-have-adhd（MIT，Ayoub Ghriss）原样收录 |
 
+## 通用模板
+
+- [AGENTS.md](./AGENTS.md)：工作区规则通用模板，含目录结构、文档产出位置、文档目录命名与整理、协作方式、Git 规范、回答风格、文档写作七章；整份复制为目标工作区的 AGENTS.md 即可直接使用，可按需在文末追加工作区自有章节。
+
 ## 安装
 
 把对应 skill 目录复制到 agent 的用户级 skill 目录（如 `~/.agents/skills/` 或 `~/.claude/skills/`）：
