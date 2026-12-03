@@ -6,10 +6,10 @@
 
 | skill | 作用 |
 | --- | --- |
-| [bilingual-doc](./bilingual-doc/SKILL.md) | 把外文技术文件（SKILL.md、提示词、协议或配置文档）做成单文件中英对照 HTML：左列原文照录并标注行区间，右列忠实中文翻译，带来源基线页头、出处标注和结构自检 |
-| [archify](./archify/SKILL.md) | 画架构、工作流、时序、数据流、生命周期、ERD、类图、树、时间线、瀑布图等原生图表并输出可交互单文件 HTML；把答案做成单页 explainer 页面（内置悬浮目录，可拖动、记忆位置）；支持仓库架构健康检查与 Story 视频。基于官方 3.3.0（Apache-2.0），目录为本地增强 |
-| [i-have-adhd](./i-have-adhd/SKILL.md) | 按 ADHD 读者习惯塑形输出：先给下一步动作、多步任务编号、跨轮次重述进度、不岔开话题、给具体时间估计、让完成的工作可见。基于 upstream i-have-adhd（MIT，Ayoub Ghriss）原样收录 |
-| [human-writing](./human-writing/SKILL.md) | 活人感写作，中文写作与改稿、给中文稿去 AI 味：知乎回答、论坛长帖、公众号文章、博客、人物故事、历史叙事、科普、教程、评测、小说、对白、口播和演讲稿。非虚构长文先核验材料是否够五件，不够就研究、追问或缩短，不靠重复解释凑字数；公文、合同、技术文档等格式化文体不适用。v1.2.0（MIT） |
+| [bilingual-doc](./bilingual-doc/SKILL.md) | 把外文技术文件（SKILL.md、提示词、协议或配置文档）做成单文件中英对照 HTML：左列原文照录并标注行区间，右列忠实中文翻译，带来源基线页头、出处标注和结构自检。本仓自研，无上游开源仓库 |
+| [archify](./archify/SKILL.md) | 画架构、工作流、时序、数据流、生命周期、ERD、类图、树、时间线、瀑布图等原生图表并输出可交互单文件 HTML；把答案做成单页 explainer 页面（内置悬浮目录，可拖动、记忆位置）；支持仓库架构健康检查与 Story 视频。基于官方 3.3.0（Apache-2.0）本地增强，原始仓库：https://github.com/tt-a1i/archify （起源仓库 https://github.com/Cocoon-AI/architecture-diagram-generator ，另见 `archify/NOTICE`） |
+| [i-have-adhd](./i-have-adhd/SKILL.md) | 按 ADHD 读者习惯塑形输出：先给下一步动作、多步任务编号、跨轮次重述进度、不岔开话题、给具体时间估计、让完成的工作可见。基于 upstream i-have-adhd（MIT，Ayoub Ghriss）原样收录，原始仓库：https://github.com/ayghri/i-have-adhd |
+| [human-writing](./human-writing/SKILL.md) | 活人感写作，中文写作与改稿、给中文稿去 AI 味：知乎回答、论坛长帖、公众号文章、博客、人物故事、历史叙事、科普、教程、评测、小说、对白、口播和演讲稿。非虚构长文先核验材料是否够五件，不够就研究、追问或缩短，不靠重复解释凑字数；公文、合同、技术文档等格式化文体不适用。v1.2.0（MIT），原始仓库：https://github.com/KKKKhazix/human-writing |
 | [answer-me-with-html](./answer-me-with-html/SKILL.md) | 把答案变成单页可视化 HTML 讲解页：模型只写 Markdown 草稿，内置 CLI（`scripts/am.mjs`，单文件零依赖，Node 20+）负责排版、配色、暗色模式、图表坐标与 STE 简化写作检查，支持单面板补丁、PDF/PNG 导出与讲解视频。基于 upstream 0.6.4（MIT）原样收录。原始仓库：https://github.com/QingYunA/answer-me-with-html ；本仓开发链接：https://github.com/354246695/zelin_skills 。详见 [answer-me-with-html/NOTICE.md](./answer-me-with-html/NOTICE.md) |
 
 ## 通用模板
