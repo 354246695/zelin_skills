@@ -1,6 +1,6 @@
 # zelin_skills
 
-个人收集仓，定位：换机或新机器也用得上的好东西——skill、好软件、好开源仓库、工具。skill 部分一个目录一个，入口为各目录下的 `SKILL.md`；工具与软件收录在下方「工具与软件收藏」。
+个人收集仓，定位：换机或新机器也用得上的好东西——skill、好软件、好开源仓库、工具。skill 部分一个目录一个，入口为各目录下的 `SKILL.md`；独立提示词放 `prompts/` 目录，一个文件一条 prompt；工具与软件收录在下方「工具与软件收藏」。
 
 ## 收录清单
 
@@ -19,6 +19,14 @@
 | 工具 | 作用 |
 | --- | --- |
 | [Winc](https://github.com/DEEIX-AI/Winc) | 轻量桌面编辑器，VSCode 替代品，Rust 编写。冷启动到第一帧约 95 ms，打开 100 MB 文件内存约 35 MB。功能：多光标、查找替换、分栏、Vim 模式；Markdown/Mermaid/PDF/Word 预览；Git 侧边 diff、按 hunk 暂存、提交图、blame；集成终端；SSH 远程和 WSL。界面支持简体中文，GPL-3.0-or-later，macOS/Linux/Windows 三平台。安装：Windows `winget install DEEIX-AI.Winc`，macOS `brew install --cask winc`，Arch `sudo pacman -S winc`，其余见 [winc.si/downloads](https://winc.si/downloads)。 |
+
+## Prompt 收录
+
+`prompts/` 目录收录独立提示词，文件名沿用上游仓库编号。
+
+| prompt | 作用 |
+| --- | --- |
+| [01-make-this-100x-faster.zh-CN.txt](./prompts/01-make-this-100x-faster.zh-CN.txt) | 性能优化提示词：改代码前先写 benchmark（p50、p95，冷启动和热启动都测）记基线，做 profiling 列出最大开销；然后按删掉工作、缓存、批处理、预计算、换算法或数据布局、移出关键路径找数量级收益。规则：不动现有测试，用户可见行为不变，每步改动后重跑 benchmark 并维护「改动 \| 之前 \| 之后 \| 倍数」表，到不了 100 倍就停下报告剩余开销。来自 awesome-100x-prompts，原始仓库：https://github.com/songth1ef/awesome-100x-prompts |
 
 ## 通用模板
 
