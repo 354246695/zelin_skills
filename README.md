@@ -11,6 +11,7 @@
 | [i-have-adhd](./i-have-adhd/SKILL.md) | 按 ADHD 读者习惯塑形输出：先给下一步动作、多步任务编号、跨轮次重述进度、不岔开话题、给具体时间估计、让完成的工作可见。基于 upstream i-have-adhd（MIT，Ayoub Ghriss）原样收录，原始仓库：https://github.com/ayghri/i-have-adhd |
 | [human-writing](./human-writing/SKILL.md) | 活人感写作，中文写作与改稿、给中文稿去 AI 味：知乎回答、论坛长帖、公众号文章、博客、人物故事、历史叙事、科普、教程、评测、小说、对白、口播和演讲稿。非虚构长文先核验材料是否够五件，不够就研究、追问或缩短，不靠重复解释凑字数；公文、合同、技术文档等格式化文体不适用。v1.2.0（MIT），原始仓库：https://github.com/KKKKhazix/human-writing |
 | [answer-me-with-html](./answer-me-with-html/SKILL.md) | 把答案变成单页可视化 HTML 讲解页：模型只写 Markdown 草稿，内置 CLI（`scripts/am.mjs`，单文件零依赖，Node 20+）负责排版、配色、暗色模式、图表坐标与 STE 简化写作检查，支持单面板补丁、PDF/PNG 导出与讲解视频。基于 upstream 0.6.4（MIT）原样收录。原始仓库：https://github.com/QingYunA/answer-me-with-html ；本仓开发链接：https://github.com/354246695/zelin_skills 。详见 [answer-me-with-html/NOTICE.md](./answer-me-with-html/NOTICE.md) |
+| [huashu-design](./huashu-design/SKILL.md) | 花叔Design：用 HTML 做高保真原型、幻灯片、动画、可视化与专家评审，覆盖 App 原型、微信小程序、App Store 宣传图/商店截图、PPT、UI mockup，导出 PDF、可编辑 PPTX、MP4/GIF。任何新设计 100% 先出三个方向初稿给用户选（指定风格/品牌也不豁免），选定才执行；带 polish 轮审、design_lint 体检与 playwright 逐屏渲染。生产级 Web App / 需后端的系统不适用。基于 upstream v3.5.0（MIT，作者花叔，对应上游提交 5906569）收录，含一处本地修改（`scripts/offline.py`）。原始仓库：https://github.com/alchaincyf/huashu-design |
 
 ## 工具与软件收藏
 
